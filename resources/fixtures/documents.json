@@ -1,0 +1,5 @@
+{
+  "description": "Technical examples for automated tests; no customer records are included.",
+  "valid": ["52998224725", "11222333000181", "12ABC34501DE35", "00000000E08G12"],
+  "invalid": ["11111111111", "00000000000000", "52998224724", "12ABC34501DE36"]
+}

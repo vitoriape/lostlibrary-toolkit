@@ -1,0 +1,27 @@
+{
+  "name": "lostlibrary-toolkit",
+  "version": "1.0.2",
+  "private": true,
+  "description": "Reusable packages and developer tools for validation, data and automation.",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "engines": {
+    "node": "24.x",
+    "npm": ">=11"
+  },
+  "packageManager": "npm@11.19.1",
+  "scripts": {
+    "test": "node --test",
+    "check": "node scripts/check-repository.mjs && npm test",
+    "example:documents": "node resources/examples/documents.mjs",
+    "pack:documents": "node scripts/pack.mjs",
+    "verify:package": "node scripts/verify-package.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vitoriape/lostlibrary-toolkit.git"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,9 @@
+BR Documents
+
+CPF/CNPJ verification logic and progressive masking include upstream MIT-licensed contributions.
+Copyright (c) 2026 Sinal Business. Licensed under MIT.
+
+Package API, documentation, resources and additional tests:
+Copyright (c) 2026 Vitória Peçanha. Licensed under MIT.
+
+No customer data, credentials or application databases are included.

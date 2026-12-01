@@ -1,0 +1,57 @@
+# Changelog <img src="./assets/lostlibrary-symbol.svg" height="48" align="right" alt="LostLibrary Toolkit"/>
+
+![Project](https://img.shields.io/badge/project-lostlibrary--toolkit-475569?style=flat-square&logo=github&logoColor=white)
+
+<details>
+<summary><strong>☰ Index</strong></summary>
+
+- [About](#about)
+- [Unreleased](#unreleased)
+- [v1.0.1](#101---2026-12-01)
+- [v1.0.0](#100---2026-12-01)
+- [Versioning](#versioning)
+
+</details>
+
+## About
+
+Histórico do toolkit. As versões dos pacotes constam em seus próprios changelogs.
+
+## [Unreleased]
+
+Sem alterações pendentes.
+
+## [1.0.2] - 2026-12-01
+
+### Changed
+
+- Distribuição pública com metadados genéricos e configuração portátil.
+- Pacote instalável e documentação atualizados.
+
+## [1.0.1] - 2026-12-01
+
+### Changed
+
+- Documentação independente das aplicações consumidoras, mantendo os avisos de copyright e a licença MIT.
+- Prepara arquivos instaláveis e checksums para distribuição em releases do GitHub.
+
+## [1.0.0] - 2026-12-01
+
+### Added
+
+- Estrutura privada de monorepo com npm workspaces, Node.js 24 e validação de metadados.
+- Pacote `@lostlibrary/br-documents` v1.0.0 com validação de CPF/CNPJ numérico e alfanumérico, normalização, detecção e máscaras progressivas.
+- Declarações TypeScript, testes, exemplo executável e empacotamento local.
+- Identidade visual original, templates de pacote e tarefas do VS Code.
+- Guias de arquitetura, desenvolvimento, consumo, contribuição, releases e roadmap.
+- CI para Linux e Windows; nenhuma publicação automática em registry.
+
+## Versioning
+
+Use `MAJOR.MINOR.PATCH`: mudanças incompatíveis incrementam MAJOR, funcionalidades compatíveis incrementam MINOR e correções/documentação incrementam PATCH.
+
+A versão raiz identifica o toolkit e seus recursos. Cada pacote possui versão própria, sincronizada com seu `package.json`, changelog e lockfile. Não aumente todos os pacotes quando apenas um mudar.
+
+Antes de uma versão, atualize metadados e histórico, rode `npm run check` e teste o tarball. Commits usam o padrão convencional em português. Tags opcionais são imutáveis: `v1.0.0` para o toolkit e `br-documents-v1.0.0` para o pacote.
+
+Datas de publicação usam `America/Sao_Paulo`. Criar commit, tag, release no GitHub e publicar em registry são operações distintas; não há publicação automática.

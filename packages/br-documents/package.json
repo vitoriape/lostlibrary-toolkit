@@ -1,0 +1,35 @@
+{
+  "name": "@lostlibrary/br-documents",
+  "version": "1.0.2",
+  "private": true,
+  "description": "CPF and numeric/alphanumeric CNPJ validation, normalization and progressive formatting.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "assets",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vitoriape/lostlibrary-toolkit.git",
+    "directory": "packages/br-documents"
+  },
+  "license": "MIT"
+}
