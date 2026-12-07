@@ -1,0 +1,35 @@
+{
+  "name": "@lostlibrary/admin-ui",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dependency-free accessible data tables, tabs, fields and permission checkboxes.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "assets",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vitoriape/lostlibrary-toolkit.git",
+    "directory": "packages/admin-ui"
+  },
+  "license": "MIT"
+}

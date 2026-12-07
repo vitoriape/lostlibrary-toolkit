@@ -1,0 +1,35 @@
+{
+  "name": "@lostlibrary/access-core",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pure deny-by-default module, action and company authorization decisions.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "assets",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vitoriape/lostlibrary-toolkit.git",
+    "directory": "packages/access-core"
+  },
+  "license": "MIT"
+}

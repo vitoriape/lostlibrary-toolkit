@@ -7,6 +7,7 @@
 
 - [About](#about)
 - [Unreleased](#unreleased)
+- [v1.1.0](#110---2026-12-07)
 - [v1.0.3](#103---2026-12-07)
 - [v1.0.2](#102---2026-12-01)
 - [v1.0.1](#101---2026-12-01)
@@ -20,6 +21,18 @@
 Histórico do toolkit. As versões dos pacotes constam em seus próprios changelogs.
 
 ## [Unreleased]
+
+## [1.1.0] - 2026-12-07
+
+### Added
+
+- Implementa import-kit, data-quality, access-core, finance-files, admin-ui, windows-profile e vm-lab v1.0.0 com APIs independentes, tipos TypeScript, exemplos e testes de contrato.
+- Valida todos os tarballs em consumidor isolado e os contratos de tipos; inclui testes DOM de acessibilidade/interação.
+- Publica os oito pacotes por workflow manual, preservando versões imutáveis e verificando instalação/aliases no registry.
+
+### Documentation
+
+- Atualiza catálogo, contratos, distribuição e limites: sem migrações automáticas, sem alegação de homologação bancária ou execução real em estações/VMs nos testes.
 
 Sem alterações pendentes.
 

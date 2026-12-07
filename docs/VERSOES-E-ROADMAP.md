@@ -4,27 +4,24 @@
 
 ## About
 
-**Versão atual:** toolkit v1.0.0, preparado em 01/12/2026. A disponibilização no GitHub é separada da publicação de pacotes em registry.
+Toolkit v1.1.0, preparado em 07/12/2026. Os pacotes têm versões independentes;
+a política permanece no [changelog](../CHANGELOG.md#versioning).
 
 ## Entregue
 
-- [x] Monorepo privado com npm workspaces e Node.js 24.
-- [x] `br-documents` v1.0.0: CPF/CNPJ, inclusive alfanumérico.
-- [x] Testes, tipos, exemplo e empacotamento em tarball.
-- [x] Guias, catálogo, identidade visual e templates.
-- [x] CI configurada para Linux e Windows.
-- [x] Histórico e política de versões.
+- [x] Oito pacotes independentes, sem dependências de runtime.
+- [x] Contratos ESM e TypeScript, exemplos e testes de limites/falhas.
+- [x] Testes DOM para controles de interface.
+- [x] Tarballs verificados num consumidor fora do workspace.
+- [x] Workflow manual para GitHub Packages e teste dos aliases instalados.
+- [x] CI Linux/Windows e audit de dependências de desenvolvimento.
 
-## Próximos passos
+## Integrações Futuras
 
-- [ ] Integrar o primeiro consumidor sem alterar o contrato funcional existente.
-- [ ] Definir casos reais e API de `import-kit`.
-- [ ] Implementar as primeiras regras de `data-quality`.
-- [ ] Escolher registry privado e estratégia de autenticação para instalações reproduzíveis.
-- [ ] Avaliar `access-core` com testes de equivalência das permissões.
-- [ ] Definir contratos próprios para pacotes Python e PowerShell.
-- [ ] Avaliar os demais itens do [catálogo](PACOTES.md).
+- [ ] Migrar consumidores mediante validação específica de cada aplicação.
+- [ ] Homologar adaptadores de banco/layout antes de uso financeiro real.
+- [ ] Validar adaptadores Windows e VirtualBox nos ambientes de destino.
+- [ ] Definir contratos próprios se forem necessários pacotes Python/PowerShell.
 
-## Fora desta entrega
-
-Nenhuma aplicação consumidora foi migrada automaticamente. Não há publicação em npm, release automático ou homologação bancária.
+Nenhum consumidor é migrado automaticamente. Publicar bibliotecas não comprova
+homologação bancária nem substitui testes de instalação em ambientes reais.

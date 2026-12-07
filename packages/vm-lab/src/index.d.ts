@@ -1,0 +1,4 @@
+export type Execute = (file:string,args:string[],options:{windowsHide:boolean;timeout:number;maxBuffer:number;shell:false})=>Promise<{stdout?:string}>;
+export function parseMachineInfo(output:string):Record<string,string>;
+export interface VirtualBoxClient {list():Promise<{name:string;id:string}[]>;info(vm:string):Promise<Record<string,string>>;diagnose(vm:string):Promise<{name:string;state:string;guestAdditions:string|null;memoryMb:number|null}>;start(vm:string,options?:{headless?:boolean}):Promise<string>;requestShutdown(vm:string):Promise<string>;screenshot(vm:string,filename:string):Promise<{vm:string;filename:string}>;copyToGuest(vm:string,options:{sources:string[];destination:string;username:string;passwordFile:string;recursive?:boolean}):Promise<{vm:string;copied:number;destination:string}>;}
+export function createVirtualBoxClient(options?:{executable?:string;execute?:Execute;timeout?:number}):VirtualBoxClient;

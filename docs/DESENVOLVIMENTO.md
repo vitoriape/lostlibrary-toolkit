@@ -23,18 +23,18 @@ npm ci --ignore-scripts
 npm run check
 ```
 
-A instalação cria os links locais dos workspaces. Esta versão não tem dependências externas e não exige arquivo `.env`.
+A instalação cria os links locais dos workspaces. Os pacotes não têm dependências de runtime. A raiz instala JSDOM e TypeScript para testes e validação de tipos; não exige arquivo `.env`.
 
 ## Comandos
 
 | Comando | Resultado |
 | --- | --- |
 | `npm test` | Testes Node dos pacotes. |
-| `npm run check` | Estrutura, versões, JSON, links locais e testes. |
+| `npm run check` | Estrutura, versões, JSON, links locais, testes de contrato e TypeScript. |
 | `npm test --workspace @lostlibrary/br-documents` | Testes somente do pacote. |
-| `npm run example:documents` | Exemplo usando a exportação pública. |
-| `npm run pack:documents` | Tarball distribuível em `artifacts/`. |
-| `npm run verify:package` | Instala o tarball num consumidor temporário independente e verifica as exportações. |
+| `npm run example:all` | Exemplo usando a exportação pública. |
+| `npm run pack:all` | Tarball distribuível em `artifacts/`. |
+| `npm run verify:all` | Instala todos os tarballs num consumidor isolado e verifica as APIs em conjunto. |
 
 Execute os comandos npm documentados no terminal do projeto.
 

@@ -39,6 +39,6 @@ Declare dependências no pacote que realmente as utiliza. A raiz deve conter som
 
 ## Distribuição
 
-O repositório é privado e os pacotes têm `private: true`. A distribuição inicial é por tarball local. Registro privado, credenciais de instalação e publicação automatizada permanecem planejados.
+O repositório é público. Os oito workspaces mantêm `private: true` para evitar publicação acidental da origem. Tarballs usam `@lostlibrary`; cópias preparadas em `artifacts/github-packages/` são publicadas como `@vitoriape` pelo workflow manual. Os pacotes não têm dependências de runtime. JSDOM e TypeScript ficam apenas nas ferramentas de desenvolvimento.
 
 Veja [Consumo](CONSUMO-DE-PACOTES.md) e [Releases](RELEASES.md).

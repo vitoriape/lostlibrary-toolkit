@@ -1,6 +1,6 @@
 {
   "name": "lostlibrary-toolkit",
-  "version": "1.0.3",
+  "version": "1.1.0",
   "private": true,
   "description": "Reusable packages and developer tools for validation, data and automation.",
   "type": "module",
@@ -14,15 +14,25 @@
   "packageManager": "npm@11.19.1",
   "scripts": {
     "test": "node --test",
-    "check": "node scripts/check-repository.mjs && npm test",
+    "check": "node scripts/check-repository.mjs && npm test && npm run check:types",
     "example:documents": "node resources/examples/documents.mjs",
     "pack:documents": "node scripts/pack.mjs",
     "verify:package": "node scripts/verify-package.mjs",
-    "prepare:github-package": "node scripts/prepare-github-package.mjs"
+    "prepare:github-package": "node scripts/prepare-github-package.mjs",
+    "check:types": "tsc --project tsconfig.json",
+    "example:all": "node scripts/run-examples.mjs",
+    "pack:all": "node scripts/pack-all.mjs",
+    "verify:all": "node scripts/verify-all-packages.mjs",
+    "verify:registry": "node scripts/verify-all-packages.mjs --registry",
+    "publish:github-packages": "node scripts/publish-github-packages.mjs"
   },
   "repository": {
     "type": "git",
     "url": "https://github.com/vitoriape/lostlibrary-toolkit.git"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "jsdom": "31.0.1",
+    "typescript": "5.9.3"
+  }
 }
