@@ -8,6 +8,7 @@
 - [About](#about)
 - [Arquitetura](#arquitetura)
 - [Pacotes](#pacotes)
+- [GitHub Packages](#github-packages)
 - [Guia rápido](#guia-rápido)
 - [Recursos](#recursos)
 - [Documentação](#documentação)
@@ -20,9 +21,9 @@
 
 Pacotes compartilhados e ferramentas de desenvolvimento para importação de dados, validação, permissões, interfaces e automação.
 
-Este é um monorepo de bibliotecas, não uma aplicação. Cada projeto consumidor instala somente o pacote necessário. O repositório é público; não há publicação automática em um registry.
+Este é um monorepo de bibliotecas, não uma aplicação. Cada projeto consumidor instala somente o pacote necessário. O repositório é público; a publicação no GitHub Packages é uma ação manual pelo workflow dedicado.
 
-![Version](https://img.shields.io/badge/version-1.0.1-334155?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-24.x-339933?logo=nodedotjs&logoColor=white) ![License](https://img.shields.io/badge/license-MIT-475569?style=flat-square)
+![Version](https://img.shields.io/badge/version-1.0.3-334155?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-24.x-339933?logo=nodedotjs&logoColor=white) ![License](https://img.shields.io/badge/license-MIT-475569?style=flat-square)
 
 ## Arquitetura
 
@@ -49,6 +50,19 @@ Os pacotes não dependem do banco, login, configuração ou marca dos sistemas c
 | `vm-lab` | Operações e diagnóstico de máquinas virtuais. | Planejado |
 
 O [catálogo](docs/PACOTES.md) explica o problema, os consumidores possíveis e os limites de cada ideia. Somente pacotes implementados aparecem em `packages/`.
+
+## GitHub Packages
+
+O pacote npm no GitHub é `@vitoriape/br-documents`, vinculado a este repositório
+pessoal. O download da release continua sendo `@lostlibrary/br-documents`.
+Para instalar pelo registry e manter os imports existentes, use o alias:
+
+```powershell
+npm install "@lostlibrary/br-documents@npm:@vitoriape/br-documents@1.0.2" --registry=https://npm.pkg.github.com
+```
+
+O npm registry do GitHub exige autenticação para instalar pacotes. Veja o
+[guia de consumo](docs/CONSUMO-DE-PACOTES.md).
 
 ## Guia rápido
 

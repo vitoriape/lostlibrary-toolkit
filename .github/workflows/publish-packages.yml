@@ -1,0 +1,38 @@
+name: Publish GitHub Package
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  packages: write
+concurrency:
+  group: publish-br-documents
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24.22.1'
+          registry-url: https://npm.pkg.github.com
+      - run: npm ci --ignore-scripts
+      - run: npm run check
+      - run: npm run pack:documents
+      - run: npm run verify:package
+      - run: npm run prepare:github-package
+      - name: Publish package linked to this repository
+        run: npm publish ./artifacts/github-package --ignore-scripts --access public
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Verify published version
+        run: |
+          package_version=$(node -p "require('./packages/br-documents/package.json').version")
+          npm view "@vitoriape/br-documents@$package_version" name version --registry=https://npm.pkg.github.com
+          consumer=$(mktemp -d)
+          npm install --prefix "$consumer" "@lostlibrary/br-documents@npm:@vitoriape/br-documents@$package_version" --ignore-scripts --no-audit --no-fund
+          cd "$consumer"
+          node --input-type=module -e "import assert from 'node:assert/strict'; import {validateCpf} from '@lostlibrary/br-documents'; assert.equal(validateCpf('52998224725'),true); console.log('Registry install and original import alias verified.');"
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

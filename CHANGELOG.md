@@ -7,6 +7,8 @@
 
 - [About](#about)
 - [Unreleased](#unreleased)
+- [v1.0.3](#103---2026-12-07)
+- [v1.0.2](#102---2026-12-01)
 - [v1.0.1](#101---2026-12-01)
 - [v1.0.0](#100---2026-12-01)
 - [Versioning](#versioning)
@@ -20,6 +22,14 @@ Histórico do toolkit. As versões dos pacotes constam em seus próprios changel
 ## [Unreleased]
 
 Sem alterações pendentes.
+
+## [1.0.3] - 2026-12-07
+
+### Added
+
+- Publicação manual no GitHub Packages como `@vitoriape/br-documents`, preservando o tarball `@lostlibrary/br-documents` e seus imports por alias npm.
+- Workflow autenticado com GITHUB_TOKEN, validação do pacote e documentação de instalação.
+
 
 ## [1.0.2] - 2026-12-01
 

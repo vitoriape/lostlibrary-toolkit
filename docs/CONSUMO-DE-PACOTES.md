@@ -4,7 +4,7 @@
 
 ## About
 
-O toolkit inteiro não deve ser instalado como dependência. Escolha um pacote; nesta versão, a distribuição é por tarball.
+O toolkit inteiro não deve ser instalado como dependência. Escolha um pacote; há distribuição por tarball e GitHub Packages.
 
 ## Gerar
 
@@ -16,14 +16,14 @@ npm run check
 npm run pack:documents
 ```
 
-O arquivo gerado é `artifacts/lostlibrary-br-documents-1.0.1.tgz`.
+O arquivo gerado é `artifacts/lostlibrary-br-documents-1.0.2.tgz`.
 
 ## Instalar
 
 No projeto consumidor, ajuste o caminho para o arquivo local:
 
 ```powershell
-npm install --save-exact "C:/caminho/lostlibrary-br-documents-1.0.1.tgz"
+npm install --save-exact "C:/caminho/lostlibrary-br-documents-1.0.2.tgz"
 ```
 
 ```javascript
@@ -47,8 +47,22 @@ O pacote usa JavaScript ESM, não acessa DOM e não fornece adaptador automátic
 
 ## Distribuição no GitHub
 
-Baixe `lostlibrary-br-documents-1.0.1.tgz` e `SHA256SUMS` no
+Baixe `lostlibrary-br-documents-1.0.2.tgz` e `SHA256SUMS` no
 [release v1.0.2](https://github.com/vitoriape/lostlibrary-toolkit/releases/tag/v1.0.2).
 Confira o checksum e instale o tarball com npm conforme o exemplo acima.
 O nome permanece `@lostlibrary/br-documents`; o pacote não é publicado no npm
 público nem no registry GitHub Packages.
+
+## GitHub Packages
+
+Configure `@vitoriape:registry=https://npm.pkg.github.com` no `.npmrc` do consumidor
+e autentique com `npm login --scope=@vitoriape --auth-type=legacy --registry=https://npm.pkg.github.com`.
+Use um token com `read:packages`; não o salve no Git.
+
+```powershell
+npm install "@lostlibrary/br-documents@npm:@vitoriape/br-documents@1.0.2"
+```
+
+O alias mantém `import ... from '@lostlibrary/br-documents'`. Também é possível
+instalar `@vitoriape/br-documents@1.0.2` diretamente e usar esse nome nos imports.
+Nenhum projeto consumidor é alterado por este processo.

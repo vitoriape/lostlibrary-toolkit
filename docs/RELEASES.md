@@ -28,6 +28,17 @@ registry GitHub Packages nem alterar o escopo `@lostlibrary`.
 
 ## Publicar pacote
 
-O pacote está com `private: true`. Para usar um registry, confirme destino, visibilidade, escopo, credenciais e política de versões; então prepare explicitamente a publicação. Não remova essa marcação só para instalar um tarball.
+O workflow **Publish GitHub Package**, executado manualmente em `main`, valida o
+repositório, testa o tarball e publica `@vitoriape/br-documents` no registry
+`https://npm.pkg.github.com`. Usa `GITHUB_TOKEN` com `packages: write`; não precisa
+de um token pessoal nos secrets. A publicação foi autorizada para este repositório.
 
-Nenhum workflow deste repositório executa `npm publish`, cria releases ou recebe credenciais de registry.
+`npm run prepare:github-package` prepara uma cópia em `artifacts/github-package`,
+com o nome do namespace pessoal e os metadados de publicação. A origem permanece
+`@lostlibrary/br-documents`, com `private: true`, para preservar os downloads e
+imports existentes. Nenhum consumidor é alterado automaticamente.
+
+O número da versão publicada corresponde à versão do pacote, não à do toolkit.
+Para republicar alterações, incremente a versão do pacote e seu changelog;
+versões já publicadas não devem ser substituídas. A visibilidade do pacote é
+controlada em suas configurações no GitHub, separadamente da visibilidade do repo.

@@ -15,11 +15,14 @@
 
 ## About
 
-`@lostlibrary/br-documents` v1.0.0: funções puras para CPF e CNPJ numérico/alfanumérico, sem dependências de runtime.
+`@lostlibrary/br-documents` v1.0.2: funções puras para CPF e CNPJ numérico/alfanumérico, sem dependências de runtime.
 
 O código de verificação inclui contribuições licenciadas sob MIT. Veja [NOTICE](NOTICE) e [LICENSE](LICENSE).
 
 ## Uso
+
+No GitHub Packages, a mesma API é publicada como `@vitoriape/br-documents@1.0.2`.
+Use um alias npm para manter os imports `@lostlibrary/br-documents`.
 
 Instale o tarball conforme o [guia de consumo](../../docs/CONSUMO-DE-PACOTES.md).
 

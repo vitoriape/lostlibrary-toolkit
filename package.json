@@ -1,6 +1,6 @@
 {
   "name": "lostlibrary-toolkit",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "private": true,
   "description": "Reusable packages and developer tools for validation, data and automation.",
   "type": "module",
@@ -17,7 +17,8 @@
     "check": "node scripts/check-repository.mjs && npm test",
     "example:documents": "node resources/examples/documents.mjs",
     "pack:documents": "node scripts/pack.mjs",
-    "verify:package": "node scripts/verify-package.mjs"
+    "verify:package": "node scripts/verify-package.mjs",
+    "prepare:github-package": "node scripts/prepare-github-package.mjs"
   },
   "repository": {
     "type": "git",
