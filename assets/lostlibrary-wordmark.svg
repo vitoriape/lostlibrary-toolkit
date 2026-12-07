@@ -1,12 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 96" role="img" aria-labelledby="title">
-  <title id="title">LostLibrary Toolkit — Shared Packages and Developer Tools</title>
-  <rect width="400" height="96" rx="16" fill="#123b35"/>
-  <g transform="translate(10 10) scale(.8)">
-    <path d="M16 30c12-3 22 0 32 7 10-7 20-10 32-7v40c-11-3-21 0-32 7-11-7-21-10-32-7Z" fill="none" stroke="#38b6a3" stroke-width="3" stroke-linejoin="round"/>
-    <path d="M48 38v38M23 39l17 6m-17 5 17 6m16-11 17-6m-17 17 17-6" stroke="#f5f1e8" stroke-width="2" stroke-linecap="round"/>
-    <path d="m48 13 9 10-9 11-9-11Z" fill="#d5b574"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="96" viewBox="0 0 400 96" role="img" aria-labelledby="title">
+  <title id="title">LostLibrary Toolkit</title>
+  <rect width="400" height="96" rx="16" fill="#0f172a"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <path d="m30 30-18 18 18 18m34-36 18 18-18 18" stroke="#f8fafc"/>
+    <path d="m54 25-14 46" stroke="#38bdf8"/>
   </g>
-  <text x="104" y="43" fill="#f5f1e8" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="27" letter-spacing="1">LOSTLIBRARY</text>
-  <text x="105" y="65" fill="#d5b574" font-family="Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="5">TOOLKIT</text>
-  <text x="105" y="82" fill="#a4c7bc" font-family="Segoe UI,Arial,sans-serif" font-size="10">SHARED PACKAGES &amp; DEVELOPER TOOLS</text>
+  <text x="104" y="45" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="27">LOSTLIBRARY</text>
+  <text x="105" y="70" fill="#38bdf8" font-family="Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="5">TOOLKIT</text>
 </svg>

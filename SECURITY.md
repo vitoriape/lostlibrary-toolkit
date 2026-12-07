@@ -1,4 +1,4 @@
-# Segurança <img src="./assets/lostlibrary-symbol.svg" height="48" align="right" alt="LostLibrary Toolkit"/>
+# Segurança <img src="https://raw.githubusercontent.com/vitoriape/lostlibrary-toolkit/main/assets/lostlibrary-symbol.svg" width="48" height="48" align="right" alt="LostLibrary"/>
 
 ![Project](https://img.shields.io/badge/project-lostlibrary--toolkit-475569?style=flat-square&logo=github&logoColor=white)
 

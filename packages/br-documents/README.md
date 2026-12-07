@@ -1,9 +1,9 @@
-# BR Documents <img src="assets/lostlibrary-symbol.svg" height="48" align="right" alt="LostLibrary Toolkit"/>
+# BR Documents <img src="https://raw.githubusercontent.com/vitoriape/lostlibrary-toolkit/main/assets/lostlibrary-symbol.svg" width="48" height="48" align="right" alt="LostLibrary"/>
 
 ![Project](https://img.shields.io/badge/project-lostlibrary--toolkit-475569?style=flat-square&logo=github&logoColor=white)
 
 <details>
-<summary><strong>☰ Index</strong></summary>
+<summary><strong>Index</strong></summary>
 
 - [About](#about)
 - [Uso](#uso)
@@ -15,13 +15,13 @@
 
 ## About
 
-`@lostlibrary/br-documents` v1.0.2: funções puras para CPF e CNPJ numérico/alfanumérico, sem dependências de runtime.
+`@lostlibrary/br-documents` v1.0.3: funções puras para CPF e CNPJ numérico/alfanumérico, sem dependências de runtime.
 
 O código de verificação inclui contribuições licenciadas sob MIT. Veja [NOTICE](NOTICE) e [LICENSE](LICENSE).
 
 ## Uso
 
-No GitHub Packages, a mesma API é publicada como `@vitoriape/br-documents@1.0.2`.
+No GitHub Packages, a mesma API é publicada como `@vitoriape/br-documents@1.0.3`.
 Use um alias npm para manter os imports `@lostlibrary/br-documents`.
 
 Instale o tarball conforme o [guia de consumo](../../docs/CONSUMO-DE-PACOTES.md).

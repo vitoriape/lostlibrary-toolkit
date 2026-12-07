@@ -1,6 +1,6 @@
 {
   "name": "@lostlibrary/import-kit",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "CSV parsing, mapped import previews, duplicate isolation and deterministic change plans.",
   "type": "module",

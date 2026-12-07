@@ -1,6 +1,6 @@
 {
   "name": "lostlibrary-toolkit",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "private": true,
   "description": "Reusable packages and developer tools for validation, data and automation.",
   "type": "module",

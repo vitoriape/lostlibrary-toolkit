@@ -1,6 +1,6 @@
 {
   "name": "@lostlibrary/access-core",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Pure deny-by-default module, action and company authorization decisions.",
   "type": "module",

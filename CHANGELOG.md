@@ -1,9 +1,9 @@
-# Changelog <img src="./assets/lostlibrary-symbol.svg" height="48" align="right" alt="LostLibrary Toolkit"/>
+# Changelog <img src="https://raw.githubusercontent.com/vitoriape/lostlibrary-toolkit/main/assets/lostlibrary-symbol.svg" width="48" height="48" align="right" alt="LostLibrary"/>
 
 ![Project](https://img.shields.io/badge/project-lostlibrary--toolkit-475569?style=flat-square&logo=github&logoColor=white)
 
 <details>
-<summary><strong>☰ Index</strong></summary>
+<summary><strong>Index</strong></summary>
 
 - [About](#about)
 - [Unreleased](#unreleased)
@@ -15,6 +15,10 @@
 - [Versioning](#versioning)
 
 </details>
+
+## [1.1.1] - 2026-12-07
+
+- Identidade visual com símbolo de código, cabeçalhos com dimensões fixas e imagens absolutas compatíveis com as páginas do GitHub Packages.
 
 ## About
 

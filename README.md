@@ -1,9 +1,9 @@
-# LostLibrary Toolkit <img src="./assets/lostlibrary-symbol.svg" height="48" align="right" alt="LostLibrary Toolkit"/>
+# LostLibrary Toolkit <img src="https://raw.githubusercontent.com/vitoriape/lostlibrary-toolkit/main/assets/lostlibrary-symbol.svg" width="48" height="48" align="right" alt="LostLibrary"/>
 
 ![Project](https://img.shields.io/badge/project-lostlibrary--toolkit-475569?style=flat-square&logo=github&logoColor=white)
 
 <details>
-<summary><strong>☰ Index</strong></summary>
+<summary><strong>Index</strong></summary>
 
 - [About](#about)
 - [Arquitetura](#arquitetura)
@@ -23,7 +23,7 @@ Pacotes compartilhados e ferramentas de desenvolvimento para importação de dad
 
 Este é um monorepo de bibliotecas, não uma aplicação. Cada projeto consumidor instala somente o pacote necessário. O repositório é público; a publicação no GitHub Packages é uma ação manual pelo workflow dedicado.
 
-![Version](https://img.shields.io/badge/version-1.1.0-334155?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-24.x-339933?logo=nodedotjs&logoColor=white) ![License](https://img.shields.io/badge/license-MIT-475569?style=flat-square)
+![Version](https://img.shields.io/badge/version-1.1.1-334155?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-24.x-339933?logo=nodedotjs&logoColor=white) ![License](https://img.shields.io/badge/license-MIT-475569?style=flat-square)
 
 ## Arquitetura
 
@@ -40,14 +40,14 @@ Os pacotes não dependem do banco, login, configuração ou marca dos sistemas c
 
 | Pacote | Finalidade | Situação |
 | --- | --- | --- |
-| [`@lostlibrary/br-documents`](packages/br-documents/README.md) | CPF/CNPJ, incluindo CNPJ alfanumérico: validação, normalização e máscaras progressivas. | Disponível · v1.0.2 |
-| `import-kit` | Prévia, mapeamento, deduplicação e conferência de importações. | Disponível · v1.0.0 |
-| `data-quality` | Verificação de chaves, referências, datas e totais. | Disponível · v1.0.0 |
-| `access-core` | Políticas reutilizáveis de módulos, perfis e empresas. | Disponível · v1.0.0 |
-| `finance-files` | Registros ASCII de largura fixa, totais e checksums; layout definido pelo consumidor. | Disponível · v1.0.0 |
-| `admin-ui` | Tabelas, formulários e navegação administrativa. | Disponível · v1.0.0 |
-| `windows-profile` | Perfis de instalação e configuração do Windows. | Disponível · v1.0.0 |
-| `vm-lab` | Operações e diagnóstico de máquinas virtuais. | Disponível · v1.0.0 |
+| [`@lostlibrary/br-documents`](packages/br-documents/README.md) | CPF/CNPJ, incluindo CNPJ alfanumérico: validação, normalização e máscaras progressivas. | Disponível · v1.0.3 |
+| `import-kit` | Prévia, mapeamento, deduplicação e conferência de importações. | Disponível · v1.0.1 |
+| `data-quality` | Verificação de chaves, referências, datas e totais. | Disponível · v1.0.1 |
+| `access-core` | Políticas reutilizáveis de módulos, perfis e empresas. | Disponível · v1.0.1 |
+| `finance-files` | Registros ASCII de largura fixa, totais e checksums; layout definido pelo consumidor. | Disponível · v1.0.1 |
+| `admin-ui` | Tabelas, formulários e navegação administrativa. | Disponível · v1.0.1 |
+| `windows-profile` | Perfis de instalação e configuração do Windows. | Disponível · v1.0.1 |
+| `vm-lab` | Operações e diagnóstico de máquinas virtuais. | Disponível · v1.0.1 |
 
 Os oito pacotes estão implementados em `packages/`, com APIs, tipos, exemplos e testes. O [catálogo](docs/PACOTES.md) descreve os contratos e os limites de cada implementação.
 
@@ -58,7 +58,7 @@ pessoal. Os downloads da release e imports por alias usam `@lostlibrary/<nome>`.
 Para instalar pelo registry e manter os imports existentes, use o alias:
 
 ```powershell
-npm install "@lostlibrary/br-documents@npm:@vitoriape/br-documents@1.0.2" --registry=https://npm.pkg.github.com
+npm install "@lostlibrary/br-documents@npm:@vitoriape/br-documents@1.0.3" --registry=https://npm.pkg.github.com
 ```
 
 O npm registry do GitHub exige autenticação para instalar pacotes. Veja o
@@ -119,6 +119,6 @@ lostlibrary-toolkit/
 
 ## Versionamento e histórico
 
-**Versão atual: v1.0.2 · 01/12/2026.** Consulte o [changelog](CHANGELOG.md) e a [política de versionamento](CHANGELOG.md#versioning). O release do toolkit inclui o pacote instalável em `.tgz` e seus checksums; não há publicação em registry.
+**Versão atual: v1.1.1 · 07/12/2026.** Consulte o [changelog](CHANGELOG.md) e a [política de versionamento](CHANGELOG.md#versioning). Os oito pacotes estão disponíveis no GitHub Packages e como downloads da release.
 
 O núcleo de documentos inclui código licenciado sob MIT. A atribuição está no [NOTICE](packages/br-documents/NOTICE) do pacote. Não são incluídos dados, bancos ou credenciais dos projetos de origem.

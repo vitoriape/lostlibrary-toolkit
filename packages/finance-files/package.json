@@ -1,6 +1,6 @@
 {
   "name": "@lostlibrary/finance-files",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Validated ASCII fixed-width records, exact control totals and SHA-256 files.",
   "type": "module",

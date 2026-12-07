@@ -1,6 +1,10 @@
-# Changelog · BR Documents <img src="assets/lostlibrary-symbol.svg" height="48" align="right" alt="LostLibrary Toolkit"/>
+# Changelog · BR Documents <img src="https://raw.githubusercontent.com/vitoriape/lostlibrary-toolkit/main/assets/lostlibrary-symbol.svg" width="48" height="48" align="right" alt="LostLibrary"/>
 
 ![Project](https://img.shields.io/badge/project-lostlibrary--toolkit-475569?style=flat-square&logo=github&logoColor=white)
+
+## [1.0.3] - 2026-12-07
+
+- Corrige o logo nas páginas dos pacotes e atualiza o símbolo para código.
 
 ## [1.0.2] - 2026-12-01
 
