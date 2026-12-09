@@ -1,6 +1,17 @@
-# Releases e distribuição <img src="https://raw.githubusercontent.com/vitoriape/lostlibrary-toolkit/main/assets/lostlibrary-symbol.svg" width="48" height="48" align="right" alt="LostLibrary"/>
+# Releases e distribuição <img src="../assets/project-icon.svg" width="48" height="48" align="right" alt="LostLibrary Toolkit"/>
 
 ![Project](https://img.shields.io/badge/project-lostlibrary--toolkit-475569?style=flat-square&logo=github&logoColor=white)
+
+<details>
+<summary><strong>☰ Index</strong></summary>
+
+- [About](#about)
+- [Preparar uma versão](#preparar-uma-versão)
+- [Publicar no GitHub](#publicar-no-github)
+- [Downloads de release](#downloads-de-release)
+- [Publicar pacote](#publicar-pacote)
+
+</details>
 
 ## About
 

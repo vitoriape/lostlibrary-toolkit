@@ -1,4 +1,4 @@
-# Catálogo de pacotes <img src="https://raw.githubusercontent.com/vitoriape/lostlibrary-toolkit/main/assets/lostlibrary-symbol.svg" width="48" height="48" align="right" alt="LostLibrary"/>
+# Catálogo de pacotes <img src="../assets/project-icon.svg" width="48" height="48" align="right" alt="LostLibrary Toolkit"/>
 
 ![Project](https://img.shields.io/badge/project-lostlibrary--toolkit-475569?style=flat-square&logo=github&logoColor=white)
 
@@ -19,7 +19,7 @@ O catálogo distingue implementação disponível de ideias. Nenhum projeto cons
 | [windows-profile](../packages/windows-profile/README.md) | Manifestos, planos dry-run e execução por adaptador com verificação de resultado. | Não instala nem altera o Windows sem adaptador explícito. |
 | [vm-lab](../packages/vm-lab/README.md) | Estado/diagnóstico VirtualBox, screenshots, cópias explícitas e desligamento ACPI. | Requer VBoxManage/Guest Additions; sem desligamento forçado. |
 
-`br-documents` mantém v1.0.3. Os demais iniciam em v1.0.0. Todos têm declarações
+`br-documents` mantém v1.0.3. Os demais estão em v1.0.1. Todos têm declarações
 TypeScript, testes de contrato e instalação verificada fora do workspace.
 
 ## Consumo

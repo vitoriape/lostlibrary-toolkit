@@ -1,17 +1,19 @@
-# Changelog <img src="https://raw.githubusercontent.com/vitoriape/lostlibrary-toolkit/main/assets/lostlibrary-symbol.svg" width="48" height="48" align="right" alt="LostLibrary"/>
+# Changelog <img src="assets/project-icon.svg" width="48" height="48" align="right" alt="LostLibrary Toolkit"/>
 
 ![Project](https://img.shields.io/badge/project-lostlibrary--toolkit-475569?style=flat-square&logo=github&logoColor=white)
 
-<details>
-<summary><strong>Index</strong></summary>
 
+<details>
+<summary><strong>☰ Index</strong></summary>
+
+- [[1.1.1] - 2026-12-07](#111---2026-12-07)
 - [About](#about)
-- [Unreleased](#unreleased)
-- [v1.1.0](#110---2026-12-07)
-- [v1.0.3](#103---2026-12-07)
-- [v1.0.2](#102---2026-12-01)
-- [v1.0.1](#101---2026-12-01)
-- [v1.0.0](#100---2026-12-01)
+- [[Unreleased]](#unreleased)
+- [[1.1.0] - 2026-12-07](#110---2026-12-07)
+- [[1.0.3] - 2026-12-07](#103---2026-12-07)
+- [[1.0.2] - 2026-12-01](#102---2026-12-01)
+- [[1.0.1] - 2026-12-01](#101---2026-12-01)
+- [[1.0.0] - 2026-12-01](#100---2026-12-01)
 - [Versioning](#versioning)
 
 </details>

@@ -1,9 +1,10 @@
-# LostLibrary Toolkit <img src="https://raw.githubusercontent.com/vitoriape/lostlibrary-toolkit/main/assets/lostlibrary-symbol.svg" width="48" height="48" align="right" alt="LostLibrary"/>
+# LostLibrary Toolkit <img src="assets/project-icon.svg" width="48" height="48" align="right" alt="LostLibrary Toolkit"/>
 
 ![Project](https://img.shields.io/badge/project-lostlibrary--toolkit-475569?style=flat-square&logo=github&logoColor=white)
 
+
 <details>
-<summary><strong>Index</strong></summary>
+<summary><strong>☰ Index</strong></summary>
 
 - [About](#about)
 - [Arquitetura](#arquitetura)
@@ -92,7 +93,7 @@ Os tarballs dos pacotes são criados em `artifacts/`; a raiz do monorepo não é
 | Guia | Quando consultar |
 | --- | --- |
 | [Arquitetura](docs/ARQUITETURA.md) | Organização, responsabilidades e dependências. |
-| [Catálogo de pacotes](docs/PACOTES.md) | O que existe e o que está planejado. |
+| [Catálogo de pacotes](docs/PACOTES.md) | Contratos, versões e limites dos oito pacotes. |
 | [Desenvolvimento](docs/DESENVOLVIMENTO.md) | Instalação, testes e tarefas locais. |
 | [Consumo de pacotes](docs/CONSUMO-DE-PACOTES.md) | Instalar um pacote em outro projeto. |
 | [Criar um pacote](docs/CRIAR-PACOTE.md) | Usar os templates e definir uma API. |
@@ -108,7 +109,7 @@ lostlibrary-toolkit/
 ├── assets/                  # Identidade visual original
 ├── docs/                    # Guias e roadmap
 ├── packages/
-│   └── br-documents/        # Primeiro pacote independente
+│   └── br-documents/        # Documentos brasileiros
 ├── resources/
 │   ├── examples/            # Exemplos executáveis
 │   ├── fixtures/            # Dados técnicos de teste
